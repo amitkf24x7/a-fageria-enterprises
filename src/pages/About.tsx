@@ -1,4 +1,4 @@
-import { CheckCircle, Target, Eye, ShieldCheck } from "lucide-react";
+import {  Target, Eye, ShieldCheck } from "lucide-react";
 
 const About = () => {
   return (
